@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AUROMA - Velas Aromáticas</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f5f1ea;
+    color: #4b3832;
+}
+
+/* NAV */
+nav {
+    background-color: #d6c1b1;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    margin: 10px;
+    text-decoration: none;
+    color: #4b3832;
+    font-weight: bold;
+}
+
+/* SECCIONES */
+section {
+    padding: 50px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* TITULOS */
+h1, h2 {
+    color: #6f4e37;
+}
+
+/* PRODUCTOS */
+.productos {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* LISTAS */
+ul {
+    line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+    background-color: #d6c1b1;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#politicas">Políticas</a>
+</nav>
+
+<!-- INICIO -->
+<section id="inicio">
+    <h1>AUROMA</h1>
+    <p>Velas aromáticas hechas a mano que transforman cada momento en una experiencia sensorial única.</p>
+</section>
+
+<!-- PRODUCTOS -->
+<section id="productos">
+    <h2>Productos</h2>
+
+    <h3>Velas Pequeñas</h3>
+    <div class="productos">
+        <div class="card">
+            <h4>Lavanda</h4>
+            <p>Aroma relajante ideal para descansar.</p>
+            <p>$80 MXN</p>
+        </div>
+        <div class="card">
+            <h4>Vainilla</h4>
+            <p>Dulce y acogedora para cualquier espacio.</p>
+            <p>$85 MXN</p>
+        </div>
+    </div>
+
+    <h3>Velas Medianas</h3>
+    <div class="productos">
+        <div class="card">
+            <h4>Café</h4>
+            <p>Aroma intenso que energiza tu día.</p>
+            <p>$150 MXN</p>
+        </div>
+        <div class="card">
+            <h4>Canela</h4>
+            <p>Ambiente cálido y reconfortante.</p>
+            <p>$160 MXN</p>
+        </div>
+    </div>
+
+    <h3>Velas Grandes</h3>
+    <div class="productos">
+        <div class="card">
+            <h4>Floral Premium</h4>
+            <p>Elegante mezcla de flores.</p>
+            <p>$250 MXN</p>
+        </div>
+        <div class="card">
+            <h4>Ámbar Luxury</h4>
+            <p>Aroma sofisticado y duradero.</p>
+            <p>$280 MXN</p>
+        </div>
+    </div>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros">
+    <h2>Nosotros</h2>
+
+    <h3>Nuestra historia</h3>
+    <p>
+    AUROMA fue fundada el 5 de febrero del 2025 con una visión clara: elaborar velas aromáticas que no solo perfumen el ambiente, sino que transformen cada momento en una experiencia sensorial única.
+    </p>
+    <p>
+    Desde su creación, AUROMA se ha enfocado en la elaboración artesanal de velas de alta calidad, utilizando ingredientes naturales y fragancias únicas que evocan emociones y recuerdos.
+    </p>
+    <p>
+    Hoy, AUROMA es sinónimo de lujo accesible, sostenibilidad y excelencia.
+    </p>
+
+    <h3>Misión</h3>
+    <p>
+    Crear momentos de paz y elegancia a través de velas aromáticas de calidad superior, elaboradas con ingredientes naturales premium y un profundo respeto por el medio ambiente.
+    </p>
+
+    <h3>Valores</h3>
+    <ul>
+        <li><strong>Sostenibilidad:</strong> Cera de soja 100% natural y envases reciclables.</li>
+        <li><strong>Artesanía:</strong> Velas hechas a mano con dedicación.</li>
+        <li><strong>Bienestar:</strong> Promovemos relajación y equilibrio emocional.</li>
+    </ul>
+
+    <h3>¿Por qué elegirnos?</h3>
+    <ul>
+        <li>Ingredientes premium</li>
+        <li>Hechas a mano</li>
+        <li>Eco-friendly</li>
+    </ul>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+    <h2>Contacto</h2>
+    <p>Email: contacto@auroma.com</p>
+    <p>WhatsApp: 983 000 0000</p>
+</section>
+
+<!-- POLITICAS -->
+<section id="politicas">
+    <h2>Políticas</h2>
+
+    <h3>Políticas de Pago</h3>
+    <p>Aceptamos efectivo, pagos en línea y crédito para mayoristas. Los pedidos se procesan tras confirmación de pago.</p>
+
+    <h3>Políticas de Devolución</h3>
+    <p>Devoluciones dentro de 10 días con producto sin uso y en su empaque original.</p>
+
+    <h3>Términos y Condiciones</h3>
+    <p>Los precios pueden cambiar sin previo aviso. Las imágenes son ilustrativas.</p>
+
+    <h3>Política de Privacidad</h3>
+    <p>No compartimos tus datos personales. Puedes solicitar su eliminación en cualquier momento.</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Síguenos:</p>
+    <a href="#">Instagram</a> |
+    <a href="#">Facebook</a> |
+    <a href="#">TikTok</a>
+    <p>© 2026 AUROMA</p>
+</footer>
+
+</body>
+</html>
